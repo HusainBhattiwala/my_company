@@ -10,7 +10,7 @@ export function ProjectDetail({ project }: { project: Project }) {
 			<section
 				className="section"
 				style={{
-					paddingTop: 64,
+					paddingTop: 128,
 					paddingBottom: 48,
 					position: "relative",
 					overflow: "hidden",
