@@ -1,5 +1,5 @@
 import { type ReactNode, useEffect, useState } from "react";
-import { OrbitMark } from "./OrbitMark";
+import { Globe } from "./Globe";
 
 const TARGETS = { users: 42000, shipped: 27 };
 const DURATION_MS = 1400;
@@ -50,7 +50,7 @@ export function Hero({
 		>
 			<div className="grid-bg" />
 			<div className="accent-glow" style={{ top: -180, left: -160 }} />
-			<OrbitMark />
+			<Globe />
 
 			<div className="container" style={{ position: "relative" }}>
 				<div

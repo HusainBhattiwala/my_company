@@ -466,6 +466,11 @@ section.section {
 }
 
 /* ---------- Responsive ---------- */
+@media (max-width: 1200px) {
+  .hide-narrow {
+    display: none !important;
+  }
+}
 @media (max-width: 900px) {
   .grid-2 {
     grid-template-columns: 1fr !important;
