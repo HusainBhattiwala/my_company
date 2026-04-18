@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 56" width="320" height="56" fill="none">
+  
+  <g transform="translate(0,8)">
+    <rect x="0" y="0" width="40" height="40" rx="8" fill="#c6ff3d"></rect>
+    
+    <path d="M10 10 L10 30 M10 20 L20 10 M10 20 L20 30" stroke="#0a0c04" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"></path>
+    
+    <circle cx="27" cy="20" r="1.6" fill="#0a0c04"></circle>
+    
+    <path d="M36 13 A8 8 0 1 0 36 27" stroke="#0a0c04" stroke-width="2.4" fill="none" stroke-linecap="square"></path>
+  </g>
+  
+  <g transform="translate(56,0)">
+    <text x="0" y="36" font-family="Geist, system-ui, sans-serif" font-size="28" font-weight="500" fill="#f4f5f7" letter-spacing="-0.02em">Kove</text>
+    <text x="80" y="36" font-family="Geist Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#8a8f99" letter-spacing="0.08em">&amp;&amp;nbsp;CO</text>
+  </g>
+</svg>
